@@ -1,0 +1,527 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		881A6EEE1C4B7E3582719D3A /* Pods_RiverIsland.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A6A3D8B8D64DAE9B0C887876 /* Pods_RiverIsland.framework */; };
+		FA5909A928CCD59C008659A4 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA5909A828CCD59C008659A4 /* AppDelegate.swift */; };
+		FA5909AD28CCD59C008659A4 /* MenuViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA5909AC28CCD59C008659A4 /* MenuViewController.swift */; };
+		FA5909B028CCD59C008659A4 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FA5909AE28CCD59C008659A4 /* Main.storyboard */; };
+		FA5909B228CCD59D008659A4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FA5909B128CCD59D008659A4 /* Assets.xcassets */; };
+		FA5909B528CCD59D008659A4 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FA5909B328CCD59D008659A4 /* LaunchScreen.storyboard */; };
+		FA5909C928CCD8EC008659A4 /* ProductsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA5909C028CCD8EB008659A4 /* ProductsViewModel.swift */; };
+		FA5909CA28CCD8EC008659A4 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA5909C228CCD8EB008659A4 /* Models.swift */; };
+		FA5909CB28CCD8EC008659A4 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA5909C428CCD8EB008659A4 /* Constants.swift */; };
+		FA5909CD28CCD8EC008659A4 /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA5909C828CCD8EC008659A4 /* APIService.swift */; };
+		FA5909CF28CDF91D008659A4 /* ProductsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA5909CE28CDF91D008659A4 /* ProductsViewController.swift */; };
+		FA5909D128CE0995008659A4 /* ProductCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA5909D028CE0995008659A4 /* ProductCell.swift */; };
+		FA5909D328CE0C16008659A4 /* ProductDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA5909D228CE0C16008659A4 /* ProductDetailViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A6A3D8B8D64DAE9B0C887876 /* Pods_RiverIsland.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_RiverIsland.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		E5DBD30136DD7F13C506D1B8 /* Pods-RiverIsland.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RiverIsland.release.xcconfig"; path = "Target Support Files/Pods-RiverIsland/Pods-RiverIsland.release.xcconfig"; sourceTree = "<group>"; };
+		FA5909A528CCD59C008659A4 /* RiverIsland.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RiverIsland.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA5909A828CCD59C008659A4 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		FA5909AC28CCD59C008659A4 /* MenuViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuViewController.swift; sourceTree = "<group>"; };
+		FA5909AF28CCD59C008659A4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		FA5909B128CCD59D008659A4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FA5909B428CCD59D008659A4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		FA5909B628CCD59D008659A4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FA5909C028CCD8EB008659A4 /* ProductsViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProductsViewModel.swift; sourceTree = "<group>"; };
+		FA5909C228CCD8EB008659A4 /* Models.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		FA5909C428CCD8EB008659A4 /* Constants.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		FA5909C828CCD8EC008659A4 /* APIService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
+		FA5909CE28CDF91D008659A4 /* ProductsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProductsViewController.swift; sourceTree = "<group>"; };
+		FA5909D028CE0995008659A4 /* ProductCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductCell.swift; sourceTree = "<group>"; };
+		FA5909D228CE0C16008659A4 /* ProductDetailViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProductDetailViewController.swift; sourceTree = "<group>"; };
+		FCD1FA076155C48AA7A007A7 /* Pods-RiverIsland.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-RiverIsland.debug.xcconfig"; path = "Target Support Files/Pods-RiverIsland/Pods-RiverIsland.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FA5909A228CCD59C008659A4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				881A6EEE1C4B7E3582719D3A /* Pods_RiverIsland.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B6ED860AA85DE1101D90DD4C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A6A3D8B8D64DAE9B0C887876 /* Pods_RiverIsland.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		BA00E0A3FAF266C89F161B51 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				FCD1FA076155C48AA7A007A7 /* Pods-RiverIsland.debug.xcconfig */,
+				E5DBD30136DD7F13C506D1B8 /* Pods-RiverIsland.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		FA59099C28CCD59C008659A4 = {
+			isa = PBXGroup;
+			children = (
+				FA5909A728CCD59C008659A4 /* RiverIsland */,
+				FA5909A628CCD59C008659A4 /* Products */,
+				BA00E0A3FAF266C89F161B51 /* Pods */,
+				B6ED860AA85DE1101D90DD4C /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		FA5909A628CCD59C008659A4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FA5909A528CCD59C008659A4 /* RiverIsland.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FA5909A728CCD59C008659A4 /* RiverIsland */ = {
+			isa = PBXGroup;
+			children = (
+				FA5909B128CCD59D008659A4 /* Assets.xcassets */,
+				FA5909BD28CCD681008659A4 /* Storyboards */,
+				FA5909BE28CCD68D008659A4 /* AppDelegate */,
+				FA5909C728CCD8EC008659A4 /* APIService */,
+				FA5909C328CCD8EB008659A4 /* Constants */,
+				FA5909C128CCD8EB008659A4 /* Models */,
+				FA5909BF28CCD8EB008659A4 /* ViewModels */,
+				FA5909BC28CCD670008659A4 /* ViewControllers */,
+				FA5909D428CE0C20008659A4 /* Cells */,
+				FA5909B628CCD59D008659A4 /* Info.plist */,
+			);
+			path = RiverIsland;
+			sourceTree = "<group>";
+		};
+		FA5909BC28CCD670008659A4 /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				FA5909AC28CCD59C008659A4 /* MenuViewController.swift */,
+				FA5909CE28CDF91D008659A4 /* ProductsViewController.swift */,
+				FA5909D228CE0C16008659A4 /* ProductDetailViewController.swift */,
+			);
+			path = ViewControllers;
+			sourceTree = "<group>";
+		};
+		FA5909BD28CCD681008659A4 /* Storyboards */ = {
+			isa = PBXGroup;
+			children = (
+				FA5909B328CCD59D008659A4 /* LaunchScreen.storyboard */,
+				FA5909AE28CCD59C008659A4 /* Main.storyboard */,
+			);
+			path = Storyboards;
+			sourceTree = "<group>";
+		};
+		FA5909BE28CCD68D008659A4 /* AppDelegate */ = {
+			isa = PBXGroup;
+			children = (
+				FA5909A828CCD59C008659A4 /* AppDelegate.swift */,
+			);
+			path = AppDelegate;
+			sourceTree = "<group>";
+		};
+		FA5909BF28CCD8EB008659A4 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				FA5909C028CCD8EB008659A4 /* ProductsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		FA5909C128CCD8EB008659A4 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FA5909C228CCD8EB008659A4 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FA5909C328CCD8EB008659A4 /* Constants */ = {
+			isa = PBXGroup;
+			children = (
+				FA5909C428CCD8EB008659A4 /* Constants.swift */,
+			);
+			path = Constants;
+			sourceTree = "<group>";
+		};
+		FA5909C728CCD8EC008659A4 /* APIService */ = {
+			isa = PBXGroup;
+			children = (
+				FA5909C828CCD8EC008659A4 /* APIService.swift */,
+			);
+			path = APIService;
+			sourceTree = "<group>";
+		};
+		FA5909D428CE0C20008659A4 /* Cells */ = {
+			isa = PBXGroup;
+			children = (
+				FA5909D028CE0995008659A4 /* ProductCell.swift */,
+			);
+			path = Cells;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FA5909A428CCD59C008659A4 /* RiverIsland */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA5909B928CCD59D008659A4 /* Build configuration list for PBXNativeTarget "RiverIsland" */;
+			buildPhases = (
+				F1C968992DA0C06F2A0FB082 /* [CP] Check Pods Manifest.lock */,
+				FA5909A128CCD59C008659A4 /* Sources */,
+				FA5909A228CCD59C008659A4 /* Frameworks */,
+				FA5909A328CCD59C008659A4 /* Resources */,
+				82738589DF4212FC546C9C79 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RiverIsland;
+			productName = RiverIsland;
+			productReference = FA5909A528CCD59C008659A4 /* RiverIsland.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FA59099D28CCD59C008659A4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1340;
+				LastUpgradeCheck = 1340;
+				TargetAttributes = {
+					FA5909A428CCD59C008659A4 = {
+						CreatedOnToolsVersion = 13.4.1;
+					};
+				};
+			};
+			buildConfigurationList = FA5909A028CCD59C008659A4 /* Build configuration list for PBXProject "RiverIsland" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FA59099C28CCD59C008659A4;
+			productRefGroup = FA5909A628CCD59C008659A4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FA5909A428CCD59C008659A4 /* RiverIsland */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FA5909A328CCD59C008659A4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA5909B528CCD59D008659A4 /* LaunchScreen.storyboard in Resources */,
+				FA5909B228CCD59D008659A4 /* Assets.xcassets in Resources */,
+				FA5909B028CCD59C008659A4 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		82738589DF4212FC546C9C79 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-RiverIsland/Pods-RiverIsland-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-RiverIsland/Pods-RiverIsland-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-RiverIsland/Pods-RiverIsland-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F1C968992DA0C06F2A0FB082 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-RiverIsland-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FA5909A128CCD59C008659A4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA5909CB28CCD8EC008659A4 /* Constants.swift in Sources */,
+				FA5909CD28CCD8EC008659A4 /* APIService.swift in Sources */,
+				FA5909D328CE0C16008659A4 /* ProductDetailViewController.swift in Sources */,
+				FA5909CF28CDF91D008659A4 /* ProductsViewController.swift in Sources */,
+				FA5909AD28CCD59C008659A4 /* MenuViewController.swift in Sources */,
+				FA5909A928CCD59C008659A4 /* AppDelegate.swift in Sources */,
+				FA5909D128CE0995008659A4 /* ProductCell.swift in Sources */,
+				FA5909C928CCD8EC008659A4 /* ProductsViewModel.swift in Sources */,
+				FA5909CA28CCD8EC008659A4 /* Models.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		FA5909AE28CCD59C008659A4 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FA5909AF28CCD59C008659A4 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		FA5909B328CCD59D008659A4 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FA5909B428CCD59D008659A4 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		FA5909B728CCD59D008659A4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FA5909B828CCD59D008659A4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FA5909BA28CCD59D008659A4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FCD1FA076155C48AA7A007A7 /* Pods-RiverIsland.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Q2ZS4CBGES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RiverIsland/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sprintsols.RiverIsland;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		FA5909BB28CCD59D008659A4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E5DBD30136DD7F13C506D1B8 /* Pods-RiverIsland.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Q2ZS4CBGES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RiverIsland/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sprintsols.RiverIsland;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FA5909A028CCD59C008659A4 /* Build configuration list for PBXProject "RiverIsland" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA5909B728CCD59D008659A4 /* Debug */,
+				FA5909B828CCD59D008659A4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FA5909B928CCD59D008659A4 /* Build configuration list for PBXNativeTarget "RiverIsland" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA5909BA28CCD59D008659A4 /* Debug */,
+				FA5909BB28CCD59D008659A4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FA59099D28CCD59C008659A4 /* Project object */;
+}
